@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Анализатор комментариев",
+  "version": "1.0",
+  "description": "Подсветка комментариев по эмоциональной окраске",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    
+    "default_icon": "icon.png"
+  },
+
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"]
+  }],
+  "icons": {
+    "128": "icon.png"
+  }
+}
